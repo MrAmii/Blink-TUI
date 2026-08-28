@@ -1,0 +1,11 @@
+# Blink credentials (contain sensitive data)
+.config/blink/config.json
+.config/blink/credentials.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local Claude Code settings (machine-specific)
+.claude/settings.local.json

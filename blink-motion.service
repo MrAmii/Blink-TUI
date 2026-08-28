@@ -1,0 +1,18 @@
+[Unit]
+Description=Blink Camera Motion Monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/home/amii/dotfiles/scripts/blink-control.py --background
+Restart=on-failure
+RestartSec=30
+StandardOutput=null
+StandardError=journal
+
+# Environment for graphical session (mpv needs display)
+Environment=DISPLAY=:0
+
+[Install]
+WantedBy=default.target
